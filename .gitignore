@@ -1,0 +1,23 @@
+# .NET
+bin/
+obj/
+Migrations/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+
+# Visual Studio
+.vs/
+.vscode/
+launchSettings.json
+
+# Environment
+appsettings.Development.json
+.env
+
+# Build results
+*.dll
+*.exe
+*.pdb

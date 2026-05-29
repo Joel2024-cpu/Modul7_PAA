@@ -1,0 +1,6 @@
+@SiakadKeuanganAPI_HostAddress = http://localhost:5041
+
+GET {{SiakadKeuanganAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
